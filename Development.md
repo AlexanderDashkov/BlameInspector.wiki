@@ -6,7 +6,7 @@ The project basicly developed in [OOP] (https://en.wikipedia.org/wiki/Object-ori
 + ReportPrinters;
 + VCS(stands for Version Control Service);
 
-Main package itself constains major classes that controles processed globally.
+Main package itself constains major classes that controles processes globally.
 
 
 ## Heavy issues
