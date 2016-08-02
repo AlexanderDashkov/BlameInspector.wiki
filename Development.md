@@ -1,3 +1,3 @@
-## Installation and tuning up
-## Running
-## Servlet mode
+## Arcitecture
+## Heavy issues
+## Future plans
