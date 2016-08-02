@@ -24,9 +24,51 @@ Once you've done the first two steps you're able to succesfully build blameInspe
 
     mvn package
 
-to simply test:
+After you had succesfull build you have .jar file in target repository. To make output of blameInspector more convenient you need to do the following step.
 
-    mvn test
+#### Additional step
+
+Copy one-jar.properties to your target directory, in target directory run:
+
+    jar uf BlameInspector-1.0-SNAPSHOT.one-jar.jar one-jar.properties
 
 ## Running
+
+First of all before analyzing any of your projects you need to make project in config.properties and fill in all required tags. 
+
+-- image of config file
+
+To analyze one of your projects(for example project with name 'ProjectName') you need to run blameInspector as following:
+
+    java -jar BlameInspector.one-jar.jar -p ProjectName -t 12000
+
+This means BlameInspector will analyze project with ProjectName(which must be declared in config.properties)  up to 12 000 ticket number. 
+
+If you need to analyze range of tickets, you may do the following:
+ 
+    java -jar BlameInspector.one-jar.jar -p ProjectName -t 12000
+
+#### Usage examples
+
+Show probable assignee for 24 ticket on MyProject:
+     
+    java -jar BlameInspector.one-jar.jar -p MyProject -t 24
+
+Set assignee for tickets from 1 to 4 on MyProject:
+
+    java -jar BlameInspector.one-jar.jar -p MyProject -r 1 4 -f -X
+
+Set assignee for tickets from 1 until tickets end on MyProject and show exception stacktrace if occurs:
+
+    java -jar BlameInspector.one-jar.jar -p MyProject -r 1 -f -X
+
+#### Command line keys
+
+There are several command line keys, their description are availalble by     --help command:
+
+    
+
 ## Servlet mode
+
+
+
