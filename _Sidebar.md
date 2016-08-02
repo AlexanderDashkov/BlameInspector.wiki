@@ -1,6 +1,9 @@
-+ [Home](https://github.com/JackSmithJunior/BlameInspector/Home)
++ [Home] (https://github.com/JackSmithJunior/BlameInspector/Home)
 + [How to use] (https://github.com/JackSmithJunior/BlameInspector/wiki/How-to-use)
-    * Installation
-    * Running
-    * Servlet mode
+    * [Installation and tuning] ()
+    * [Running] ()
+    * [Servlet mode] ()
 + [Development process] (https://github.com/JackSmithJunior/BlameInspector/wiki/Development)
+    * [Arcitecture] ()
+    * [Heavy issues] ()
+    * [Future plans] ()
