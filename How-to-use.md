@@ -66,9 +66,26 @@ Set assignee for tickets from 1 until tickets end on MyProject and show exceptio
 
 There are several command line keys, their description are availalble by     --help command:
 
+     -help                       help key
+     -o,--stored                 is using stored data
+     -p,--project <project>      project name
+     -t,--ticket <number>        ticket number
+     -r,--range <range bounds>   tickets range
+     -a,--all                    all ticket evaluating
+     -f,--fix                    set assignee automatically - enables program to set probable assignee in your issueTracker 
+     -i,--interactive            ask user whether set assignee
+     -s,--show                   just print assignee, no setting (default)
+     -g                          generate html report
+     -X                          debug mode - show exception message if BlameInspector fails
+     -d                          parse project source files, usefull if project contains exceptions which were optimised by JVM
     
 
 ## Servlet mode
 
+There is also servlet mode key:
 
+    --server
 
+Which allows user to run blameInspector once and then it will send to localhost:9090 refreshed report every 20 minutes.
+
+-- image of servlet version
