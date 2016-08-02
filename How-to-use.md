@@ -1,1 +1,3 @@
-There will be basic info about using blame inspector.
+## Installation and tuning up
+## Running
+## Servlet mode
