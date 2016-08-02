@@ -1,0 +1,1 @@
+There will be basic information about development processes in blame insperctor.
