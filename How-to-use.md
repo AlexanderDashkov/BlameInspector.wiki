@@ -6,9 +6,15 @@ First of all you need to pull latest commit in master or branch or just do clone
 
 --- image here of cloning 
 
+Also you need to clone folowing repositories for succesfull build:
+
++ [BlameWhoTest] (https://github.com/JackSmithJunior/BlameWhoTest)
++ [Kotlin] (https://github.com/JetBrains/Kotlin)
++ [Guava] (https://github.com/google/guava)
+
 #### Second step
 
-After you have local copy of this repository you need to fill in fields config.properties file in target directory. 
+After you have local copy of this repository you need to create and fill in fields config.properties file in directory. To make at as simple as possible copy [default.properties] (https://github.com/JackSmithJunior/BlameInspector/blob/master/BlameInspector/default.properties) file and rename it to 'config.properties' and fill in your data for acessing local repository, issue tracker.
  
 #### Third step
 
