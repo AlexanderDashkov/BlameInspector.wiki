@@ -1,5 +1,5 @@
-# About
+### About
 
-# How to use and install
+### How to use and install
 
-# Development
+### Development
