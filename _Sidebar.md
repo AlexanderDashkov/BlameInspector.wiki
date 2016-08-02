@@ -1,4 +1,4 @@
-+ [Home] (https://github.com/JackSmithJunior/BlameInspector/Home)
++ [Home] (https://github.com/JackSmithJunior/BlameInspector/wiki)
 + [How to use] (https://github.com/JackSmithJunior/BlameInspector/wiki/How-to-use)
     * [Installation and tuning up] (https://github.com/JackSmithJunior/BlameInspector/wiki/Development#installation-and-tuning-up)
     * [Running] (https://github.com/JackSmithJunior/BlameInspector/wiki/Development#running)
