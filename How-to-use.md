@@ -4,7 +4,7 @@
 
 First of all you need to pull latest commit in master or branch or just do clone of this repository.
 
---- image here of cloning 
+![Cloning project](https://github.com/JackSmithJunior/BlameInspector/blob/master/wiki%20images/cloning.png)
 
 Also you need to clone folowing repositories for succesfull build:
 
@@ -16,7 +16,7 @@ Also you need to clone folowing repositories for succesfull build:
 
 After you have local copy of this repository you need to create and fill in fields config.properties file in directory. To make at as simple as possible copy [default.properties] (https://github.com/JackSmithJunior/BlameInspector/blob/master/BlameInspector/default.properties) file and rename it to 'config.properties' and fill in your data for acessing local repository, issue tracker.
 
--- config properties image
+![Config file properties](https://github.com/JackSmithJunior/BlameInspector/blob/master/wiki%20images/config.png)
  
 #### Third step
 
@@ -35,8 +35,6 @@ Copy one-jar.properties to your target directory, in target directory run:
 ## Running
 
 First of all before analyzing any of your projects you need to make project in config.properties and fill in all required tags. 
-
--- image of config file
 
 To analyze one of your projects(for example project with name 'ProjectName') you need to run blameInspector as following:
 
