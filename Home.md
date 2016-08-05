@@ -12,7 +12,7 @@ The BlameInspector uses several development tools, such as:
 * Source Code Hosting;
 
 to make your development easier. The folowing tools are fully or partly compatible with BlameInspector.
-![Compatability] (https://drive.google.com/file/d/0B02_mnTsF0eeMHkxa3RkZnFGcWc/view?usp=sharing)
+![Compatability] (https://github.com/JackSmithJunior/BlameInspector/blob/master/wiki%20images/Compatability.png)
 
 ### How it works
 
