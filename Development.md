@@ -8,7 +8,7 @@ The project basicly developed in [OOP] (https://en.wikipedia.org/wiki/Object-ori
 
 The content of these packages:
 
-![Packages contents] ()
+![Packages contents] (https://github.com/JackSmithJunior/BlameInspector/blob/master/wiki%20images/serverMode.png)
 
 Each class of these packages interact with corresponding(to their names) part of development system.   
 
