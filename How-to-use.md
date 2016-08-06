@@ -86,4 +86,4 @@ There is also servlet mode key:
 
 Which allows user to run blameInspector once and then it will send to localhost:9090 refreshed report every 20 minutes.
 
-! [Server mode] (https://github.com/JackSmithJunior/BlameInspector/blob/master/wiki%20images/serverMode.png)
+![Server mode] (https://github.com/JackSmithJunior/BlameInspector/blob/master/wiki%20images/serverMode.png)
