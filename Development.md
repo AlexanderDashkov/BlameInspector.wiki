@@ -29,13 +29,57 @@ When the program has started with apropriate command line keys, it will overcome
 
 Main package contains mostly classes that do part of processes described in previous paragraph. 
 
--  
+-  Main - main execution point, command line processing, server mode;
+-  Manager - server interaction, paralleling processes, proccessing tickets, BlameInspector results storage;
+-  BlameInspector - each ticket handling suboperations;
+-  PropertyService  - config file parsing, info storage;
+-  ServicesFactory - [factory] (https://en.wikipedia.org/wiki/Factory_method_pattern) for all services;
+-  StackTraceTree - tree structure to define duplicates;
+-  TicketInfo - ticket info storage (one object for one ticket);
+-  TraceInfo - [trace(stackTrace)] (https://en.wikibooks.org/wiki/Java_Programming/Stack_trace) info storage;
+
+All the classes that left are classes defining exceptions. 
 
 ## StackTraceTree structure
 
+StackTraceTree stucture is a tree structure that allows to find duplicate tickets using their stacktraces. StackTraceTree class has two major methods:
+
+    ArrayList<Integer> addTicket(ArrayList<TraceInfo> stackTrace, int ticketNumber);
+    ArrayList<ArrayList<Integer>> getDuplicates();
+
+Their work very simple, but still important. StackTrace tree is simply a tree, which is storing in every node [stackTraceElement(frame)] (https://docs.oracle.com/javase/7/docs/api/java/lang/StackTraceElement.html). If this is last frame in StackTrace, this node shall be called leaf and has no descendants. So, for example, we having root with nothing in it as starting point, when we call addTicket method, we will create a new branch in our tree. 
+
+![Ticket appending] ()
+
+If next ticket will be different in each frame, next ticket will build its own branch. But if its frames starting from the top matching to those, which already exist, no brunch will be created untill the new frame will come up.
+
+![Crating subbranch] ()
+
+If there will be no new frames, that will mean that we came across duplicate ticket. So we will reach leaf, which is already exists. 
+
+![Finding duplicate] () 
+
+The leaf is different from ordinary node. He stores not only frame, it also contains ArrayList<Integer> with numbers of tickets which have final frame in this leaf. Reference to this ArrayList also is on return from addTicket.
+
 ## Heavy issues
+
+There are several problems that I'm looking forward to solve:
+
+- [Bottleneck in blameResult] (https://github.com/JackSmithJunior/BlameInspector/issues/54)
+- [Bug in creating report] (https://github.com/JackSmithJunior/BlameInspector/issues/59)
+- [Complete SVN compatability] (https://github.com/JackSmithJunior/BlameInspector/issues/25) 
+- [Modify test architecture] (https://github.com/JackSmithJunior/BlameInspector/issues/61)
 
 ## Future plans
 
+There are some ideas to be explored and expanded:
+
+- Let the user delete themselves, because they are innocent;
+- [Code review part;] (https://github.com/JackSmithJunior/BlameInspector/issues/56)
+
 ## Testing process
 
+There are two packages of testing:
+
++ autotest : contains tests using full interaction with all systems, using real projects;
++ unittest : containts unit tests, testing separately some parts of BlameInspector;
