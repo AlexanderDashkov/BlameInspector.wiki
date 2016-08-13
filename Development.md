@@ -8,7 +8,7 @@ The project basicly developed in [OOP] (https://en.wikipedia.org/wiki/Object-ori
 
 The content of these packages:
 
-![Packages contents] ()
+![Packages contents] (https://github.com/JackSmithJunior/BlameInspector/blob/master/wiki%20images/IssueTrackerService.png)
 
 Each class of these packages interact with corresponding(to their names) part of development system.   
 
@@ -49,15 +49,15 @@ StackTraceTree stucture is a tree structure that allows to find duplicate ticket
 
 Their work very simple, but still important. StackTrace tree is simply a tree, which is storing in every node [stackTraceElement(frame)] (https://docs.oracle.com/javase/7/docs/api/java/lang/StackTraceElement.html). If this is last frame in StackTrace, this node shall be called leaf and has no descendants. So, for example, we having root with nothing in it as starting point, when we call addTicket method, we will create a new branch in our tree. 
 
-![Ticket appending] ()
+![Ticket appending] (https://github.com/JackSmithJunior/BlameInspector/blob/master/wiki%20images/Root.png)
 
 If next ticket will be different in each frame, next ticket will build its own branch. But if its frames starting from the top matching to those, which already exist, no brunch will be created untill the new frame will come up.
 
-![Crating subbranch] ()
+![Creating subbranch] (https://github.com/JackSmithJunior/BlameInspector/blob/master/wiki%20images/Subbranch.png)
 
 If there will be no new frames, that will mean that we came across duplicate ticket. So we will reach leaf, which is already exists. 
 
-![Finding duplicate] () 
+![Finding duplicate] (https://github.com/JackSmithJunior/BlameInspector/blob/master/wiki%20images/Duplicate.png) 
 
 The leaf is different from ordinary node. He stores not only frame, it also contains ArrayList<Integer> with numbers of tickets which have final frame in this leaf. Reference to this ArrayList also is on return from addTicket.
 
